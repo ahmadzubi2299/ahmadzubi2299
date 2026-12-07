@@ -1,14 +1,12 @@
-\<h1 align="center">Hi, I'm Ahmad Aziz\</h1>
+<h1 align="center">Hi, I'm Ahmad Aziz</h1>
 
-\<h3 align="center">Artificial Intelligence Student | Aspiring AI/ML Engineer\</h3>
+<h3 align="center">Artificial Intelligence Student | Aspiring AI/ML Engineer</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/ahmad-aziz-217742351/](https://www.linkedin.com/in/ahmad-aziz-217742351/)">LinkedIn\</a> •
-&#x20; \<a href="[https://github.com/ahmadzubi2299](https://github.com/ahmadzubi2299)">GitHub\</a> •
-&#x20; \<a href="[https://kaggle.com/codermaddo](https://kaggle.com/codermaddo)">Kaggle\</a>
-\</p>
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmad-aziz-217742351/">LinkedIn</a> •
+  <a href="https://github.com/ahmadzubi2299">GitHub</a> •
+  <a href="https://kaggle.com/codermaddo">Kaggle</a>
+</p>
 
 ## About Me
 
@@ -83,15 +81,16 @@ A machine learning application that predicts the likelihood of diabetes using pa
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ahmadzubi2299&show_icons=true&hide_border=true](https://github-readme-stats.vercel.app/api?username=ahmadzubi2299\&show_icons=true\&hide_border=true)" alt="GitHub Statistics" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmadzubi2299&show_icons=true&hide_border=true" alt="GitHub Statistics" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadzubi2299&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadzubi2299\&layout=compact\&hide_border=true)" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadzubi2299&layout=compact&hide_border=true" alt="Most Used Languages" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning continuously. Building practically. Growing in AI.\</i>
-\</p>
-
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <i>Learning continuously. Building practically. Growing in AI.</i>
+</p>
