@@ -12,12 +12,12 @@
 
 I am a final-semester BS Artificial Intelligence student at the University of Agriculture, Peshawar, with an interest in developing practical solutions using Artificial Intelligence and Machine Learning.
 
-- 🎓 BS Artificial Intelligence — University of Agriculture, Peshawar.
-- 🤖 Interested in Machine Learning, Deep Learning, and Computer Vision.
-- 🔬 Exploring Medical AI and research in Diabetic Retinopathy detection.
-- 💻 Building practical projects to strengthen my AI development skills.
-- 🌱 Continuously learning and improving my technical knowledge.
-- 🤝 Open to AI/ML internships, research opportunities, and collaboration.
+-  BS Artificial Intelligence — University of Agriculture, Peshawar.
+-  Interested in Machine Learning, Deep Learning, and Computer Vision.
+-  Exploring Medical AI and research in Diabetic Retinopathy detection.
+-  Building practical projects to strengthen my AI development skills.
+-  Continuously learning and improving my technical knowledge.
+-  Open to AI/ML internships, research opportunities, and collaboration.
 
 ## Technical Skills
 
